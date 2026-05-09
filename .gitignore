@@ -1,0 +1,7 @@
+.vs/
+KafkaConsumerWorker/bin/
+KafkaConsumerWorker/obj/
+KafkaProducerApi/bin/
+KafkaProducerApi/obj/
+KafkaProducerApi/appsettings.json
+KafkaConsumerWorker/appsettings.json

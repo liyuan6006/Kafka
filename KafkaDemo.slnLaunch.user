@@ -1,0 +1,15 @@
+[
+  {
+    "Name": "New Profile",
+    "Projects": [
+      {
+        "Path": "KafkaProducerApi\\KafkaProducerApi.csproj",
+        "Action": "Start"
+      },
+      {
+        "Path": "KafkaConsumerWorker\\KafkaConsumerWorker.csproj",
+        "Action": "Start"
+      }
+    ]
+  }
+]
